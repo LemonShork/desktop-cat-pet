@@ -1,0 +1,6 @@
+﻿# secrets
+discord bot/token.txt
+
+# python junk
+__pycache__/
+*.pyc
