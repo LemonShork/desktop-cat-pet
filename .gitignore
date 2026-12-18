@@ -1,5 +1,14 @@
-﻿# secrets
-discord bot/token.txt
+﻿# secrets / private stuff — NEVER commit
+discord bot/
+token.txt
+NOTES.md
+NOTES_head.tmp
+used.txt
+bewerbung/
+
+# separate repos / scratch
+github-profile/
+New folder/
 
 # python junk
 __pycache__/
